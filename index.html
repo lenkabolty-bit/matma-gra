@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Przygoda Matematyczna z Bajlą i Boltym</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="loading-content">
+            <h1>🐕 Przygoda Matematyczna 🐕</h1>
+            <p>Ładowanie gry z Bajlą i Boltym...</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="game-container">
+        <div id="hud">
+            <div class="hud-top">
+                <div class="score-panel">
+                    <h3>🏆 Punkty: <span id="score">0</span></h3>
+                    <p>Przeszkoda: <span id="current-obstacle">0</span>/10</p>
+                </div>
+                <div class="lives-panel">
+                    <h3>❤️ Życia: <span id="lives">3</span></h3>
+                </div>
+            </div>
+        </div>
+
+        <div id="question-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="dog-avatar">
+                    <div class="dog-face"></div>
+                    <p class="dog-name"></p>
+                </div>
+                <h2>Rozwiąż zadanie!</h2>
+                <p id="question-text" class="question"></p>
+                <div id="answer-options"></div>
+                <div id="feedback" class="hidden"></div>
+                <div class="help-section">
+                    <button id="hint-btn" class="hint-btn">💡 Podpowiedź</button>
+                    <p id="hint-text" class="hint hidden"></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="victory-modal" class="modal hidden">
+            <div class="modal-content victory">
+                <h1>🎉 Gratulacje! 🎉</h1>
+                <div class="dogs-celebration">
+                    <div class="dog-celebrate">🐕 Bajla</div>
+                    <div class="dog-celebrate">🐕 Bolty</div>
+                </div>
+                <p>Ukończyłaś cały tor przeszkód!</p>
+                <p class="final-score">Twój wynik: <span id="final-score">0</span> punktów</p>
+                <button id="restart-btn" class="action-btn">Zagraj ponownie</button>
+            </div>
+        </div>
+
+        <div id="controls-info">
+            <p>⌨️ Sterowanie: Strzałki lub WASD | Spacja - skok</p>
+            <p>Kliknij przeszkodę aby rozwiązać zadanie!</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
