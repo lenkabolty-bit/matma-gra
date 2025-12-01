@@ -518,15 +518,19 @@ function updatePlayer() {
     player.velocity.z = moveZ * player.speed;
 
     // Grawitacja
-    if (player.mesh.position.y > 0) {
+    if (player.mesh.position.y > 0 || player.velocity.y > 0) {
         player.velocity.y -= 0.02;
-    } else {
-        player.velocity.y = 0;
-        player.mesh.position.y = 0;
-        player.isJumping = false;
     }
 
+    // Aktualizuj pozycję
     player.mesh.position.add(player.velocity);
+
+    // Sprawdź czy gracz dotknął ziemi
+    if (player.mesh.position.y <= 0) {
+        player.mesh.position.y = 0;
+        player.velocity.y = 0;
+        player.isJumping = false;
+    }
 
     // Ograniczenia ruchu (nie wychodź ze ścieżki)
     player.mesh.position.x = Math.max(-3, Math.min(3, player.mesh.position.x));
