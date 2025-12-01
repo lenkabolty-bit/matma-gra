@@ -131,6 +131,10 @@ canvas {
     pointer-events: all;
 }
 
+.hidden {
+    display: none !important;
+}
+
 .modal.hidden {
     display: none;
 }

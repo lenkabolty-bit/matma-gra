@@ -208,7 +208,7 @@ function init() {
         if (keys.hasOwnProperty(e.key)) {
             keys[e.key] = true;
         }
-        if (e.key === ' ') {
+        if (e.key === ' ' || e.code === 'Space') {
             e.preventDefault();
             jump();
         }
