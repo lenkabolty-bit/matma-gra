@@ -34,10 +34,19 @@ Interaktywna gra 3D do nauki matematyki dla klasy 7! Przygoda z Twoimi pieskami 
 
 ## 🚀 Jak uruchomić grę?
 
-### Opcja 1: Prosty sposób
+### 🌐 Graj online (zalecane - działa na wszystkich urządzeniach!)
+**Chcesz grać z telefonu, tabletu lub innego komputera?**
+
+👉 **[Zobacz instrukcje publikacji w chmurze ZA DARMO!](JAK-OPUBLIKOWAC.md)** 👈
+
+Najlepsza opcja: **GitHub Pages** - w 2 minuty masz grę online!
+
+### 💻 Graj lokalnie na swoim komputerze
+
+#### Opcja 1: Prosty sposób
 Wystarczy otworzyć plik `index.html` w przeglądarce (Chrome, Firefox, Edge, Safari)!
 
-### Opcja 2: Lokalny serwer (zalecane)
+#### Opcja 2: Lokalny serwer (zalecane)
 Jeśli masz Python:
 
 ```bash
