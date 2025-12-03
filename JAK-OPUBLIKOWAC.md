@@ -15,7 +15,7 @@ GitHub Pages to darmowy hosting od GitHub - idealny dla Twojej gry!
    - Kliknij **Settings** (Ustawienia) u góry
    - W menu z lewej znajdź **Pages**
    - W sekcji "Source" (Źródło):
-     - Branch: wybierz `claude/math-learning-game-01HWaNobAGfcbJPjkwMwYNCm`
+     - Branch: wybierz `claude/publish-fixes-01Pyz2qXoFtkzN8UG6p8EUBL` (najnowsza wersja z naprawami!)
      - Folder: zostaw `/ (root)`
    - Kliknij **Save** (Zapisz)
 
@@ -48,7 +48,7 @@ Netlify to super prosty hosting - wystarczy przeciągnąć pliki!
 2. Kliknij **Sign up** (możesz zalogować się przez GitHub)
 3. **New site from Git** → wybierz **GitHub**
 4. Wybierz repozytorium `matma-gra`
-5. Wybierz branch `claude/math-learning-game-01HWaNobAGfcbJPjkwMwYNCm`
+5. Wybierz branch `claude/publish-fixes-01Pyz2qXoFtkzN8UG6p8EUBL` (najnowsza wersja!)
 6. Build settings - zostaw puste (to tylko HTML/CSS/JS)
 7. Kliknij **Deploy**
 8. Gotowe! Dostaniesz link typu `https://twoja-gra.netlify.app`
